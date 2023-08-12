@@ -1,3 +1,3 @@
 Explain implementation of functions.
 
-- [memmove](opa)
+- [memmove](memmove_implementation)
