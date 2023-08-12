@@ -1,6 +1,6 @@
 ## memmove e memcpy
 
-`memcpy` - copia n bytes do `src` para o `dest`. Caso ococorra overlap, o resultado é indefinido.
+`memcpy` - copia n bytes do `src` para o `dest`. Caso ococorra overlap, o resultado é indefinido.  
 `memmove` - copia n bytes do `src` para o `dest` e faz o tratamento do overlap, ou seja, caso ocorra o overlap não há perda de dados. Exemplo:
 
 ```c
